@@ -1,0 +1,61 @@
+.about-info {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px 70px;
+  padding-inline: 20px;
+  width: 100%;
+  background: var(--color-white);
+  box-shadow: 1px 8px 10px 2px var(--first-shadow-color);
+  border-radius: 20px;
+
+  p {
+    font-size: 15px;
+    color: #777;
+    text-align: center;
+  }
+
+  .about-btn {
+    button {
+      position: absolute;
+      right: 20px;
+      bottom: 20px;
+      background: var(--first-color);
+      color: var(--color-white);
+      border-radius: 30px;
+
+      &:hover {
+        background: var(--first-color-hover);
+      }
+    }
+  }
+}
+
+.education {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 70px;
+  width: 100%;
+
+  .resume-item {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    color: var(--text-color-second);
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: -8px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50px;
+      background-color: var(--first-color);
+      margin-top: 2px;
+    }
+  }
+}
